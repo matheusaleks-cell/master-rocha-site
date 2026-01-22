@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-brand-light text-brand-text antialiased font-sans selection:bg-brand-accent selection:text-white;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif text-brand-dark;
+  }
+}
+
+.clip-image-left {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 10% 100%);
+}
+
+.clip-image-right {
+  clip-path: polygon(0 0, 100% 0, 90% 100%, 0% 100%);
+}
